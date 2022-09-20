@@ -2,6 +2,8 @@
 
 # Example
 ```cpp
+#include "DCEL.h"
+
 int main() {
     return 0;
 }
