@@ -1,5 +1,5 @@
 # Introduction
-The Doubly-Connected Edge List (DCEL) is a basic data structure to store geometric objects in 2D space. 
+The Doubly-Connected Edge List (DCEL) is a basic data structure to represent a planar subdivision. 
 
 # Example
 ```cpp
