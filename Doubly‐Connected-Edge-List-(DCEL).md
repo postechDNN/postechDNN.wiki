@@ -1,5 +1,5 @@
 # Introduction
-The Doubly-Connected Edge List (DCEL) is a basic data structure representing a planar subdivision. DCEL supports efficiently manipulating information associated with the planar subdivision (vertex, edge, face). 
+The Doubly-Connected Edge List (DCEL) is a core data structure supporting POSTECH DNN. DCEL supports efficiently manipulating information associated with the planar subdivision (vertex, edge, face). DCEL is used to a point location and compute a Voronoi diagram in this project.
 
 | ![image](https://user-images.githubusercontent.com/41495913/191874531-46d97fc1-0363-4fa6-994f-c516d7122334.png) |
 |:--:|
