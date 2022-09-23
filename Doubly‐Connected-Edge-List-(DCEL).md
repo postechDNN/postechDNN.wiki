@@ -13,7 +13,8 @@ The Doubly-Connected Edge List (DCEL) is a basic data structure representing a p
 int main() {
     DCEL dcel1 = text_to_DCEL("input1.txt");
     DCEL dcel2 = text_to_DCEL("input2.txt");
-
+    dcel1.merge(dcel2);
+    print_DCEL(dcel1);
     return 0;
 }
 ```
