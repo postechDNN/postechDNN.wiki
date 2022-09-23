@@ -1,5 +1,5 @@
 # Introduction
-The Doubly-Connected Edge List (DCEL) is a basic data structure to represent a planar subdivision. DCEL supports to represent obstacles in the plane for the nearest neighbor search.
+The Doubly-Connected Edge List (DCEL) is a basic data structure representing a planar subdivision. DCEL supports represent obstacles in the plane for the nearest neighbor search.
 
 # Example
 ```cpp
