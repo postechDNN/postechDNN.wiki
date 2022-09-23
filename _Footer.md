@@ -1,1 +1,1 @@
-Developement of this software is supported by Korean government (SW Starlab).
+Development of this software is supported by Korean government (SW Starlab).
