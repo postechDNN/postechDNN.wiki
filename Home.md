@@ -1,6 +1,6 @@
 PostechDNN supports various data structures and algorithms that work in dynamic geometric environment.
 
-Our repository consists of five directories. [DataStructures] folder contains data structures to maintain dynamic geometric environment. [Algorithms] folder contains algorithms running in dynamic geometric environment. [IPELET] folder contains ipelet softwares that can be used in [ipe](https://ipe.otfried.org/). [NearestNeighbor] folder contains DNN softwares. [Example] folder contains sample softwares using PostechDNN libraries.
+Our repository consists of five directories. [DataStructures] directory contains data structures to maintain dynamic geometric environment. [Algorithms] directory contains algorithms running in dynamic geometric environment. [IPELET] directory contains ipelet softwares that can be used in [ipe](https://ipe.otfried.org/). [NearestNeighbor] directory contains DNN softwares. [Example] directory contains sample softwares using PostechDNN libraries.
 See below for detailed information.
 
 PostechDNN follows MIT license.
