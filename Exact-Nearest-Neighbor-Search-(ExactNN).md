@@ -2,6 +2,10 @@
 ExactNN is a software to find the nearest neighbor in the plane. The implementation of the software is based on the paper 
 # Example
 ```cpp
+#include "CS.h"
+#include <vector>
+#include <random>
+
 int main() {
 	std::vector<Point*> vec;
 
