@@ -1,5 +1,5 @@
 # Introduction
-Exact nearest neighbor search(ExactNN) is a program for find the nearest neighbor 
+ExactNN is a software to find the nearest neighbor in the plane. The implementation of the software is based on the paper 
 # Example
 
 # Implementation
