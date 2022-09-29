@@ -1,6 +1,29 @@
 # Introduction
 ExactNN is a software to find the nearest neighbor in the plane. The implementation of the software is based on the paper 
 # Example
+```cpp
+int main() {
+	std::vector<Point*> vec;
 
+	std::random_device rd;
+	std::mt19937 gen(rd());
+
+	std::uniform_int_distribution<int> r(1, 999);
+	
+	Point* s = new Point(0.1, 0.1);
+	Point* t = new Point(999.9, 999.9);
+	for (int i = 0; i < 100; i++) {
+		double x = r(gen) + 0.5;
+		double y = r(gen) + 0.5;
+		vec.push_back(new Point(x, y));
+	}
+
+	auto CS = conforming_subdivision(s, t, vec); 
+	DCEL D = CS.build_subdivision(); // constructs vertex conforming subdivision
+	DCEL D_ls = build_ls_subdivision(D); // constructs edge conforming subdivision
+
+	return 0;
+}
+```
 # Implementation
 [https://github.com/postechDNN/postechDNN/tree/ESP_plane/dnn/DataStructures/Algorithms/ESP_plane](https://github.com/postechDNN/postechDNN/tree/ESP_plane/dnn/DataStructures/Algorithms/ESP_plane)
