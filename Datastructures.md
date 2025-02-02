@@ -1,9 +1,9 @@
-This library provides some data structures. To use these data structures, import **DataStructure_x64release.lib** or **DataStructure_x86release.lib**. 
+This library provides some datastructures. To use these datastructures, import **DataStructure_x64release.lib** or **DataStructure_x86release.lib**. 
 
 # AVLTree
 
-This project is an implementation of AVLTree which can support various kinds of line-sweep algorithms such as line sweep intersection, constructing point location datastructure, etc.  
-There is no corresponding paper.
+This datastructure is an implementation of AVLTree which can support various kinds of line-sweep algorithms such as line sweep intersection, constructing point location datastructure, etc.  
+Import **AVLTree.h** to use this datastructure. 
 
 ## What is 'AVLTree'
 
