@@ -9,6 +9,6 @@ PostechDNN follows MIT license.
 
 Dynamic nearest neighbor(DNN) supports fast high-dimensional nearest neighbor search queries in the presence of polygonal obstacles. Also, it supports insertion, and deletion of obstacles and sites. DNN softwares can be used in many fields including machine learning, vision, computer graphics, and data analysis.
 
-# How to use
+# How to use(Windows,Visual Studio)
 To use postechDNN, first clone the repository into local device. By opening DNN.sln by Visual Studio, you have full access to postechDNN libraries. 
 Headers are included in dnn/includes and .lib files are included in dnn/libs.
