@@ -10,7 +10,7 @@ Exact Nearest Neighbor Search (ExactNN) is an exact dynamic nearest neighbor sea
 |Update time|$O(n\log n)$|
 |Space|$O(n\log n)$|
 
-<\center>
+</center>
 
 # Example
 ```cpp
