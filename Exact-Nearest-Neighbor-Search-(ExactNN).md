@@ -30,4 +30,4 @@ int main() {
 }
 ```
 # Implementation
-[https://github.com/postechDNN/postechDNN/tree/ESP_plane/dnn/DataStructures/Algorithms/ESP_plane](https://github.com/postechDNN/postechDNN/tree/ESP_plane/dnn/DataStructures/Algorithms/ESP_plane)
+[https://github.com/postechDNN/postechDNN/tree/ExactNN_v2/dnn/NearestNeighbor/ENN_v2](https://github.com/postechDNN/postechDNN/tree/ExactNN_v2/dnn/NearestNeighbor/ENN_v2)
