@@ -1,5 +1,13 @@
 # Introduction
 Exact Nearest Neighbor Search (ExactNN) is an exact dynamic nearest neighbor search software in the plane. The implementation of the software is based on [the paper](https://epubs.siam.org/doi/abs/10.1137/S0097539795289604) written by Hershberger and Suri. The software first construct the shortest path map for given input sites and obstacles. After the construction, it supports nearest neighbor query for given points in the plane.
+
+||Complexity|
+|------|---|
+|Preprocessing time|$O(n\log n)$|
+|Query time|$O(\log n)$|
+|Update time|$O(n\log n)$|
+|Space|$O(n\log n)$|
+
 # Example
 ```cpp
 #include "CS.h"
