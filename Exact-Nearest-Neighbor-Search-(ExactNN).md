@@ -7,7 +7,7 @@ Exact Nearest Neighbor Search (ExactNN) is an exact dynamic nearest neighbor sea
 |------|---|
 |Preprocessing time|$O(n\log n)$|
 |Query time|$O(\log n)$|
-|Update time of Point/Polygon|$O(n\log n)$|
+|Update time of Site/Polygon|$O(n\log n)$|
 |Space|$O(n\log n)$|
 
 </center>
